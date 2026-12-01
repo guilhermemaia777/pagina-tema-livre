@@ -103,3 +103,37 @@ footer {
   padding: 15px;
   font-size: 0.9em;
 }
+/* ==========================================================
+   Adaptação para telas pequenas (responsividade)
+   ========================================================== */
+
+/* As imagens nunca ficam mais largas que a caixa onde estão,
+   e a altura acompanha para não distorcer */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Telas de até 600px de largura (celulares) */
+@media (max-width: 600px) {
+
+  /* Menu: um link embaixo do outro, em vez de lado a lado */
+  nav ul {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  /* Título um pouco menor para caber na tela */
+  h1 {
+    font-size: 1.6em;
+  }
+
+  /* Menos espaço nas laterais para sobrar mais lugar para o texto */
+  main {
+    padding: 10px;
+  }
+
+  section {
+    padding: 15px;
+  }
+}
