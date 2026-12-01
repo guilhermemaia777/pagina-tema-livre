@@ -1,0 +1,105 @@
+/* ==========================================================
+   Fã-clube Batman — folha de estilo principal
+   Cores do tema: preto, cinza escuro e amarelo do bat-sinal
+   ========================================================== */
+
+/* Variáveis com as cores usadas em toda a página */
+:root {
+  --cor-fundo: #111111;
+  --cor-caixa: #1e1e1e;
+  --cor-texto: #e8e8e8;
+  --cor-destaque: #f5c518;
+}
+
+/* Remove margens padrão do navegador e faz a largura incluir a borda */
+* {
+  box-sizing: border-box;
+}
+
+/* Estilo geral da página: fundo escuro, texto claro e fonte legível */
+body {
+  margin: 0;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+/* Cabeçalho: faixa escura com o título e o menu, centralizados */
+header {
+  background-color: #000000;
+  border-bottom: 4px solid var(--cor-destaque);
+  padding: 20px;
+  text-align: center;
+}
+
+/* Título principal em amarelo */
+h1 {
+  color: var(--cor-destaque);
+  margin: 10px 0;
+}
+
+/* Menu: tira as bolinhas da lista e coloca os links lado a lado */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Links do menu em amarelo, sem sublinhado */
+nav a {
+  color: var(--cor-destaque);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Sublinha o link quando o mouse passa ou quando recebe foco pelo teclado */
+nav a:hover,
+nav a:focus {
+  text-decoration: underline;
+}
+
+/* Conteúdo principal: largura máxima para o texto não ficar esticado */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Cada seção vira uma "caixa" cinza com borda amarela à esquerda */
+section {
+  background-color: var(--cor-caixa);
+  border-left: 4px solid var(--cor-destaque);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+/* Títulos das seções em amarelo */
+h2 {
+  color: var(--cor-destaque);
+  margin-top: 0;
+}
+
+/* Imagens com cantos arredondados */
+figure img {
+  border-radius: 8px;
+}
+
+/* Legenda das imagens menor e em itálico */
+figcaption {
+  font-size: 0.9em;
+  font-style: italic;
+  color: #b0b0b0;
+}
+
+/* Rodapé: faixa escura no final da página */
+footer {
+  background-color: #000000;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+}
