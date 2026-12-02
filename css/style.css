@@ -96,6 +96,61 @@ figcaption {
   color: #b0b0b0;
 }
 
+/* Formulário: itens lado a lado, quebrando linha se faltar espaço */
+form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Campo do ano: fundo escuro, texto claro e borda cinza */
+input {
+  padding: 8px;
+  font-size: 1em;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  border: 2px solid #555555;
+  border-radius: 6px;
+  width: 140px;
+}
+
+/* Borda amarela quando o campo está selecionado */
+input:focus {
+  border-color: var(--cor-destaque);
+  outline: none;
+}
+
+/* Botão amarelo com texto preto, nas cores do tema */
+button {
+  padding: 8px 18px;
+  font-size: 1em;
+  font-weight: bold;
+  background-color: var(--cor-destaque);
+  color: #000000;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Botão fica um pouco mais claro com o mouse ou o foco do teclado */
+button:hover,
+button:focus {
+  background-color: #ffd84d;
+}
+
+/* Mensagem de erro em vermelho claro (classe colocada pelo script.js) */
+.erro {
+  color: #ff6b6b;
+  font-weight: bold;
+}
+
+/* Mensagem de resultado em amarelo (classe colocada pelo script.js) */
+.sucesso {
+  color: var(--cor-destaque);
+  font-weight: bold;
+}
+
 /* Rodapé: faixa escura no final da página */
 footer {
   background-color: #000000;
